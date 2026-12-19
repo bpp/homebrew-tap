@@ -6,8 +6,8 @@
 class BppSeqs < Formula
   desc "Convert sequence/variant data (BAM/CRAM, gVCF, FASTA, PHYLIP, NEXUS) to BPP format"
   homepage "https://github.com/bpp/bpp-seqs"
-  url "https://github.com/bpp/bpp-seqs/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "b0351f6b99dc4d68f5d2c6827ae4c7c4188db958ece0cdace475effcdd6ea870"
+  url "https://github.com/bpp/bpp-seqs/archive/refs/tags/v0.3.1.tar.gz"
+  sha256 "6b20e629bdf380447dc90c8a460653f8c7b7e581d7c45f86405decb411d2e8ee"
   license "AGPL-3.0-or-later"
   head "https://github.com/bpp/bpp-seqs.git", branch: "main"
 
